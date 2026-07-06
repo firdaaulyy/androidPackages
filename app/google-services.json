@@ -1,0 +1,49 @@
+{
+  "project_info": {
+    "project_number": "1015876936256",
+    "firebase_url": "https://desasigap-65122-default-rtdb.asia-southeast1.firebasedatabase.app",
+    "project_id": "desasigap-65122",
+    "storage_bucket": "desasigap-65122.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:1015876936256:android:887a8174c832d6b04bf5a5",
+        "android_client_info": {
+          "package_name": "com.example.desasigap"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDY_Zdps3PpZ39pfHGXfmGIx71AIyw5_nQ"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:1015876936256:android:7ebd74ada87496484bf5a5",
+        "android_client_info": {
+          "package_name": "com.example.simulasi"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDY_Zdps3PpZ39pfHGXfmGIx71AIyw5_nQ"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
